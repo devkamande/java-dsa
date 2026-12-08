@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.class
+
+# Local example DS (kept locally for reference, ignored on push)
+src/main/java/com/dsa/impl/example/
+src/test/java/com/dsa/impl/example/
