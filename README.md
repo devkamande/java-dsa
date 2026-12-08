@@ -3,7 +3,7 @@
 Minimal Java 25 + Maven + JUnit 5 repository for learning Data Structures & Algorithms together.
 
 **Collaborators**
-- Gitau — [@GitauMoses](https://github.com/GitauMoses) → `src/main/java/com/dsa/impl/gitau/`
+- Gitau — [@devkamande](https://github.com/devkamande) → `src/main/java/com/dsa/impl/gitau/`
 - Wendie — [@Darlene-13](https://github.com/Darlene-13) → `src/main/java/com/dsa/impl/wendie/`
 
 ---
